@@ -1,0 +1,1 @@
+Another pure-JavaScript DOM implementation? Please, why?
