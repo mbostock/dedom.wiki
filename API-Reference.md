@@ -10,7 +10,9 @@ Given an <i>HTML</i> string, returns a parsed <a href="#Document">document</a>.
 
 Given a <i>document</i>, returns a serialized HTML string.
 
-## DOM API Support
+## DOM API
+
+So far, only partial support for DOM Level 1 Core.
 
 ### Node
 
