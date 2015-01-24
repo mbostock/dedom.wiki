@@ -29,4 +29,21 @@ So far, only partial support for DOM Level 1 Core.
 <a href="node_DOCUMENT_FRAGMENT_NODE" href="#node_DOCUMENT_FRAGMENT_NODE">#</a> Node.DOCUMENT_FRAGMENT_NODE<br>
 <a href="node_NOTATION_NODE" href="#node_NOTATION_NODE">#</a> Node.NOTATION_NODE<br>
 
-<a name="node_nodeName" href="#node_nodeName">#</a> node.<b>nodeName</b>
+<a name="node_nodeName" href="#node_nodeName">#</a> node.<b>nodeName</b><br>
+<a name="node_nodeValue" href="#node_nodeValue">#</a> node.<b>nodeValue</b><br>
+<a name="node_nodeType" href="#node_nodeType">#</a> node.<b>nodeType</b><br>
+<a name="node_parentNode" href="#node_parentNode">#</a> node.<b>parentNode</b><br>
+<a name="node_childNodes" href="#node_childNodes">#</a> node.<b>childNodes</b><br>
+<a name="node_firstChild" href="#node_firstChild">#</a> node.<b>firstChild</b><br>
+<a name="node_lastChild" href="#node_lastChild">#</a> node.<b>lastChild</b><br>
+<a name="node_previousSibling" href="#node_previousSibling">#</a> node.<b>previousSibling</b><br>
+<a name="node_nextSibling" href="#node_nextSibling">#</a> node.<b>nextSibling</b><br>
+<a name="node_attributes" href="#node_attributes">#</a> node.<b>attributes</b><br>
+<a name="node_ownerDocument" href="#node_ownerDocument">#</a> node.<b>ownerDocument</b><br>
+
+<a name="node_insertBefore" href="#node_insertBefore">#</a> node.<b>insertBefore</b>(<i>newChild</i>, <i>refChild</i>)<br>
+<a name="node_replaceChild" href="#node_replaceChild">#</a> node.<b>replaceChild</b>(<i>newChild</i>, <i>oldChild</i>)<br>
+<a name="node_removeChild" href="#node_removeChild">#</a> node.<b>removeChild</b>(<i>oldChild</i>)<br>
+<a name="node_appendChild" href="#node_appendChild">#</a> node.<b>appendChild</b>(<i>newChild</i>)<br>
+<a name="node_hasChildNodes" href="#node_hasChildNodes">#</a> node.<b>hasChildNodes</b>()<br>
+<a name="node_cloneNode" href="#node_cloneNode">#</a> node.<b>cloneNode</b>(<i>deep</i>)<br>
